@@ -1,0 +1,19 @@
+# IDE files
+*.iml
+.idea
+.gradle
+local.properties
+
+# Build files
+/build
+/app/build
+
+# Captures and keys
+*.keystore
+captures/
+
+# Misc
+.DS_Store
+
+# Generated files
+**/build/
